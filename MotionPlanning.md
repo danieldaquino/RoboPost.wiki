@@ -8,8 +8,6 @@ When navigating, the robot must control its own motion so that it follows the tr
 ![Software Diagram](Media/Software.png)
 ![Hardware Diagram](Media/Hardware.png)
 
-# Line Cruiser
-
 ## Motion Planning
 
 ![Line Cruiser Feedback Diagram](Media/feedbackLineCruiser.png)

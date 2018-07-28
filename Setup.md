@@ -1,5 +1,3 @@
-# Setting up your own RoboPost
-
 ## Getting the hardware
 
 Our custom hardware was designed and built with 3d printed parts, and our own lab-etched PCB boards.

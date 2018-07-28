@@ -1,10 +1,3 @@
-Line Sensor Driver
-==================
-
-Module responsible for gathering line sensor data
-
-## Line Sensing
-
 ![Line Sensing Hardware Diagram](Media/LineSensingHard.png)
 
 The track is a black line printed onto a white background. Therefore, in order to successfully detect a line, the sensor must

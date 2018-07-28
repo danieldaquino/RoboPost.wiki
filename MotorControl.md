@@ -1,6 +1,3 @@
-Dual Motor Controller
-=====================
-
 ![Feedback Diagram](Media/feedback.png)
 ![Software Diagram](Media/software.png)
 

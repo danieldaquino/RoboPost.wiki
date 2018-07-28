@@ -19,9 +19,10 @@ Check out this video demo on Youtube:
 
 ## Web Human Machine Interface
 
-1. [How it transfers data from the MSP board to the Photon board](https://github.com/danielwalnut/RoboPost/wiki/SPI)
-2. [How it transfers data from the Photon to the Server](https://github.com/danielwalnut/RoboPost/wiki/TCP)
-2. [How it transfers data from the Server to the Web](https://github.com/danielwalnut/RoboPost/wiki/Web)
+1. [Introduction to the Interface between web and Robot](https://github.com/danielwalnut/RoboPost/wiki/InterfaceGeneral)
+2. [How it transfers data from the MSP board to the Photon board](https://github.com/danielwalnut/RoboPost/wiki/SPI)
+3. [How it transfers data from the Photon to the Server](https://github.com/danielwalnut/RoboPost/wiki/TCP)
+4. [How it transfers data from the Server to the Web](https://github.com/danielwalnut/RoboPost/wiki/Web)
 
 ## Setup
 

@@ -13,19 +13,19 @@ Check out this video demo on Youtube:
 
 ## Control System
 
-1. [How the Line Sensing works](https://github.com/danielwalnut/RoboPost/wiki/LineSensing.md)
-2. [How it plans its own trajectory](https://github.com/danielwalnut/RoboPost/wiki/MotionPlanning.md)
-3. [How it controls the motor](https://github.com/danielwalnut/RoboPost/wiki/MotorControl.md)
+1. [How the Line Sensing works](https://github.com/danielwalnut/RoboPost/wiki/LineSensing)
+2. [How it plans its own trajectory](https://github.com/danielwalnut/RoboPost/wiki/MotionPlanning)
+3. [How it controls the motor](https://github.com/danielwalnut/RoboPost/wiki/MotorControl)
 
 ## Web Human Machine Interface
 
-1. [How it transfers data from the MSP board to the Photon board](https://github.com/danielwalnut/RoboPost/wiki/SPI.md)
-2. [How it transfers data from the Photon to the Server](https://github.com/danielwalnut/RoboPost/wiki/TCP.md)
-2. [How it transfers data from the Server to the Web](https://github.com/danielwalnut/RoboPost/wiki/Web.md)
+1. [How it transfers data from the MSP board to the Photon board](https://github.com/danielwalnut/RoboPost/wiki/SPI)
+2. [How it transfers data from the Photon to the Server](https://github.com/danielwalnut/RoboPost/wiki/TCP)
+2. [How it transfers data from the Server to the Web](https://github.com/danielwalnut/RoboPost/wiki/Web)
 
 ## Setup
 
-[How to setup your RoboPost](https://github.com/danielwalnut/RoboPost/wiki/Setup.md)
+[How to setup your RoboPost](https://github.com/danielwalnut/RoboPost/wiki/Setup)
 
 # Questions?
 
